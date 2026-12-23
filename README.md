@@ -203,3 +203,12 @@ No confidential company profiles, API credentials, runtime databases, or private
 ## Author
 
 Elaheh Lotfian
+
+### Future Improvements
+
+- Integrate independent semantic verification and bounded repair.
+- Expand evaluation and comparative benchmarking.
+- Optimize inference cost and latency through model selection and prompt caching.
+- Enable controlled live LLM inference.
+- Strengthen authentication, data isolation, and monitoring.
+- Deploy on Google Cloud with automated CI/CD pipelines.
