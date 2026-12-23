@@ -1,0 +1,25 @@
+# Local synthetic demo only. Both services are published on this computer only.
+# The UI shares the API's network, because both accept loopback addresses only.
+services:
+  api:
+    build: {context: ., target: api}
+    command: ["python", "-m", "uvicorn", "app.synthetic_demo:create_synthetic_app", "--factory", "--host", "0.0.0.0", "--port", "8000"]
+    environment:
+      APP_MODE: test
+      EXTERNAL_PROCESSING_ALLOWED: "false"
+    ports: ["127.0.0.1:8000:8000", "127.0.0.1:8501:8501"]
+    read_only: true
+    tmpfs: ["/tmp", "/srv/private/runtime:uid=10001"]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+  ui:
+    build: {context: ., target: ui}
+    environment:
+      API_BASE_URL: http://127.0.0.1:8000
+      UI_ARTIFACT_MODE: synthetic
+    network_mode: "service:api"
+    depends_on: [api]
+    read_only: true
+    tmpfs: ["/tmp"]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]

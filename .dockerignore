@@ -1,0 +1,21 @@
+# Allowlist: everything is excluded unless named here. Private profiles, project
+# records, databases, secrets and tests can therefore never enter an image.
+*
+!pyproject.toml
+!constraints-windows-py312.txt
+!app
+!ui
+**/__pycache__
+**/*.py[cod]
+**/.env*
+**/*.pem
+**/*.key
+**/*.pdf
+**/*.log
+**/*.db*
+**/*.sqlite*
+# Private application data: excluded explicitly as well as by the allowlist
+demo_inputs
+demo_fallback
+**/demo_inputs
+**/demo_fallback

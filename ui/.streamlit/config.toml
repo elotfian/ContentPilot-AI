@@ -1,0 +1,32 @@
+# Loaded next to the main script, so it applies from any working directory.
+[server]
+address = "127.0.0.1"
+port = 8501
+headless = true
+enableCORS = true
+enableXsrfProtection = true
+# Megabytes; matches the backend limit per file.
+maxUploadSize = 5
+fileWatcherType = "none"
+runOnSave = false
+
+[browser]
+gatherUsageStats = false
+
+[client]
+showErrorDetails = "none"
+toolbarMode = "minimal"
+
+# ContentPilot AI: light page, white card and inputs, navy accent; the system sans-serif font.
+[theme]
+base = "light"
+primaryColor = "#1B365D"
+backgroundColor = "#F7F8FA"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#1F2937"
+font = "sans serif"
+borderColor = "#E5E7EB"
+showWidgetBorder = true
+baseRadius = "0.6rem"
+headingFontSizes = ["1.55rem", "1.25rem", "1.05rem"]
+headingFontWeights = [600, 600, 600]

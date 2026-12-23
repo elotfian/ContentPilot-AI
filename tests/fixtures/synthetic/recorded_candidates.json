@@ -1,0 +1,46 @@
+{
+  "note": "Model outputs about fictional companies, kept verbatim for structural validation tests. Not approved copy and not evidence of factual grounding.",
+  "short_body": {
+    "status": "article",
+    "article": {
+      "headline": "Inventory Planning Support",
+      "lead": "Harborline Distribution manages inventory for customers across its distribution centers. Northfield Analytics provides inventory planning and demand forecasting services that could support a structured review of planning assumptions, demand signals, and replenishment decisions.",
+      "body": [
+        "If your team is looking at how inventory targets are set, a practical first step could be to assess where forecast inputs, service expectations, and stock policies may differ by customer or location. Northfield Analytics could support that review with inventory planning and demand forecasting services, using the operating context you already manage across distribution centers.",
+        "A focused pilot could explore whether current planning assumptions are aligned with recent demand patterns and the cadence of replenishment decisions. Useful decision criteria might include which inventory segments to review first, how forecast exceptions are handled, and what level of planning visibility would help your team compare scenarios without disrupting current operations.",
+        "If there is interest, Northfield Analytics and Harborline Distribution could discuss a scoped conversation around planning priorities, current data availability, and the questions that matter most for your customer inventory. That would allow both teams to test whether a structured planning review is a fit before considering any broader work."
+      ],
+      "call_to_action": "Discuss an inventory planning review"
+    },
+    "reason_code": null
+  },
+  "four_paragraphs": {
+    "status": "article",
+    "article": {
+      "headline": "Inventory Planning Support",
+      "lead": "Northfield Analytics works with organizations that manage inventory and distribution centers. For Harborline Distribution, a focused inventory planning review could help assess how demand forecasting may support day-to-day decisions and planning assumptions.",
+      "body": [
+        "Northfield Analytics provides inventory planning and demand forecasting services, which may be relevant where inventory levels must be aligned with customer demand across distribution operations. In a Harborline context, the discussion could start with the planning inputs already used, the assumptions behind them, and the points where visibility is strongest or weakest.",
+        "A practical next step could be to review a limited set of inventory planning questions together: which demand patterns are most variable, where forecast assumptions are changing, and how those changes affect replenishment timing. That kind of assessment would not require a broad program at the outset; it could begin with one site, one product group, or one planning cycle.",
+        "If the fit looks reasonable, Northfield could then help define whether a broader demand forecasting pilot would be useful and what decision criteria would justify expanding it. The goal would be to support more consistent planning discussions using the information Harborline already tracks, while keeping the scope clear and manageable.",
+        "If helpful, we can compare planning assumptions."
+      ],
+      "call_to_action": "Schedule a planning discussion"
+    },
+    "reason_code": null
+  },
+  "structurally_valid": {
+    "status": "article",
+    "article": {
+      "headline": "Inventory Planning for Distribution",
+      "lead": "Northfield Analytics provides inventory planning and demand forecasting services that could be relevant for Harborline Distribution as it operates distribution centers and manages inventory for customers. A focused discussion could assess where planning assumptions, demand signals, and service levels may need closer alignment.",
+      "body": [
+        "If Harborline is reviewing its inventory planning approach, a practical first step could be to define which planning decisions need better support: replenishment timing, stock targets, or forecast review cadence. Northfield Analytics could then explore whether its demand forecasting work fits the way Harborline serves customers across distribution centers, and what inputs would be available for an initial assessment. That discussion could also clarify the decision criteria for any pilot or analysis.",
+        "A useful evaluation would likely start with current planning data, the frequency of demand changes, and the points where inventory decisions depend on judgment rather than repeatable signals. Northfield Analytics could help frame questions such as which items require tighter planning, how exceptions are handled, and what service outcomes Harborline wants to protect. If those assumptions are clear, both teams could decide whether a limited scope review would be more appropriate than a broader engagement.",
+        "From there, Harborline could compare current planning practices against the insights available from forecasting and inventory planning support. The next step might be to agree on the planning horizon, the products or locations in scope, and the measures that would indicate whether the approach is worth expanding. If helpful, Northfield Analytics could join a working session to map these inputs and define a sensible pilot shape before any wider commitment."
+      ],
+      "call_to_action": "Assess a pilot scope"
+    },
+    "reason_code": null
+  }
+}

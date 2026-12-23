@@ -1,0 +1,25 @@
+{
+ "schema": "offline-eval-selection/1",
+ "report_id": "fictional_example",
+ "methodology": {
+  "name": "public summary of the rules applied (example)",
+  "path": "evaluation/examples/METHODOLOGY_SUMMARY.md",
+  "sha256": "d4199f6234b89bfaffb4f7156703f4c5aa56264596905d979d3352ab38315e86"
+ },
+ "experiments": [
+  {
+   "configuration": "example-config",
+   "role": "FICTIONAL EXAMPLE",
+   "dataset": "synthetic",
+   "arm": "example-config",
+   "ledger": {
+    "path": "evaluation/examples/ledger.json",
+    "sha256": "41e31d43abecbfad88aaed8a6797be2f63bade2dd413076e5667789c60ebf367"
+   },
+   "labels": {
+    "path": "evaluation/examples/labels.json",
+    "sha256": "52d293ff662140d79464b13d5dcafbe584924c2a7fcc014dfb20dee85983b75c"
+   }
+  }
+ ]
+}

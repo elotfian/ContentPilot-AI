@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "contentpilot-ai"
+version = "0.1.0"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "anyio>=4.10,<5",
+    "fastapi>=0.128.2,<1",
+    "uvicorn>=0.48,<1",
+    "pydantic>=2.13.5,<3",
+    # pdfplumber pins the exact pdfminer.six release.
+    "pdfminer.six",
+    "pdfplumber>=0.11.9,<1",
+    "python-multipart>=0.0.29,<1",
+    "openai>=2.54.0,<3",
+    "starlette>=1.0,<2",
+]
+
+[project.optional-dependencies]
+ui = ["streamlit>=1.68,<2", "reportlab>=5.1.3,<6", "httpx>=0.28.1,<1"]
+test = ["contentpilot-ai[ui]", "pytest>=9,<10"]
+
+[tool.setuptools.packages.find]
+include = ["app", "app.*", "ui", "ui.*"]
+
+[tool.setuptools.package-data]
+ui = [".streamlit/config.toml"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

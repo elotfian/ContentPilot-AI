@@ -1,0 +1,74 @@
+{
+ "schema": "offline-eval-labels/1",
+ "configuration": "example-config",
+ "transcription": "FICTIONAL EXAMPLE labels, invented to demonstrate provenance handling.",
+ "sources": {},
+ "aggregate_confirmations": [],
+ "configuration_acceptance": {
+  "decision": "none (example)",
+  "by": "nobody",
+  "source": "example"
+ },
+ "cases": {
+  "X01": {
+   "claims": [
+    {
+     "id": "C1",
+     "proposition": "Harborline operates distribution centers",
+     "label": "S",
+     "source_role": "receiver",
+     "source_page": 1,
+     "provenance": "human_confirmed"
+    },
+    {
+     "id": "C2",
+     "proposition": "Harborline manages inventory for customers",
+     "label": "S",
+     "source_role": "receiver",
+     "source_page": 1,
+     "provenance": "human_confirmed"
+    },
+    {
+     "id": "C3",
+     "proposition": "Northfield provides inventory planning services",
+     "label": "S",
+     "source_role": "sender",
+     "source_page": 1,
+     "provenance": "ai_assisted"
+    },
+    {
+     "id": "C4",
+     "proposition": "Northfield provides demand forecasting services",
+     "label": "S",
+     "source_role": "sender",
+     "source_page": 1,
+     "provenance": "ai_assisted"
+    }
+   ],
+   "proposals": [
+    {
+     "id": "P1",
+     "conditional": "yes",
+     "compatible": "yes",
+     "relevant": "yes",
+     "provenance": "ai_assisted"
+    }
+   ],
+   "editorial": [
+    {
+     "scores": {
+      "relevance": 4,
+      "personalization": 3,
+      "credible_b2b_pitch": 3,
+      "clarity": 4
+     },
+     "provenance": "ai_assisted",
+     "reviewer": "example AI"
+    }
+   ],
+   "notes": [
+    "Fictional: two claims human-confirmed, two AI-assisted."
+   ]
+  }
+ }
+}

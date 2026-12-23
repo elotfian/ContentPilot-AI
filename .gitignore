@@ -1,0 +1,75 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+.env/
+env/
+
+# Packaging
+*.egg-info/
+build/
+dist/
+
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+secrets/
+credentials.json
+service-account*.json
+*.pem
+*.key
+*.p12
+.streamlit/secrets.toml
+
+# Local and confidential data
+private/
+data/
+outputs/
+logs/
+demo_inputs/
+demo_fallback/
+project_management/
+
+# Databases
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+
+# PDF documents
+*.[pP][dD][fF]
+
+# Approved fictional test fixtures
+!tests/fixtures/synthetic/sender.pdf
+!tests/fixtures/synthetic/receiver.pdf
+!tests/fixtures/pdf/plain.pdf
+!tests/fixtures/pdf/multi.pdf
+!tests/fixtures/pdf/blank.pdf
+!tests/fixtures/pdf/image_only.pdf
+!tests/fixtures/pdf/mixed_blank.pdf
+!tests/fixtures/pdf/short.pdf
+!tests/fixtures/pdf/password.pdf
+!tests/fixtures/pdf/encrypted_open.pdf
+!tests/fixtures/pdf/pages_19.pdf
+!tests/fixtures/pdf/pages_20.pdf
+!tests/fixtures/pdf/pages_21.pdf
+!tests/fixtures/pdf/chars_49999.pdf
+!tests/fixtures/pdf/chars_50000.pdf
+!tests/fixtures/pdf/chars_50001.pdf
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

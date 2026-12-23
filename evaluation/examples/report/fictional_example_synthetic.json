@@ -1,0 +1,303 @@
+[
+ {
+  "experiment": {
+   "arm": "example-config",
+   "configuration": "example-config",
+   "dataset": "synthetic",
+   "labels": {
+    "path": "evaluation/examples/labels.json",
+    "sha256": "52d293ff662140d79464b13d5dcafbe584924c2a7fcc014dfb20dee85983b75c"
+   },
+   "ledger": {
+    "path": "evaluation/examples/ledger.json",
+    "sha256": "41e31d43abecbfad88aaed8a6797be2f63bade2dd413076e5667789c60ebf367"
+   },
+   "role": "FICTIONAL EXAMPLE"
+  },
+  "labels_meta": {
+   "aggregate_confirmations": [],
+   "configuration_acceptance": {
+    "by": "nobody",
+    "decision": "none (example)",
+    "source": "example"
+   },
+   "sources": {}
+  },
+  "ledger_status": "complete",
+  "metrics": {
+   "affected_articles": "0/1",
+   "attempts": 3,
+   "attempts_with_unknown_cost": 0,
+   "audit_coverage": "1/1",
+   "claim_total": 4,
+   "claims": {
+    "C": 0,
+    "Q": 0,
+    "S": 4,
+    "U": 0
+   },
+   "completed": 3,
+   "cost_recomputation_matches": true,
+   "editorial_median_of_means": 3.5,
+   "editorial_provenance": [
+    "ai_assisted"
+   ],
+   "end_to_end_case_ms": {
+    "max": 9020,
+    "median": 2020,
+    "min": 1520,
+    "n": 3,
+    "total": 12560
+   },
+   "estimated_cost_per_accepted": 0.0108,
+   "estimated_cost_per_request": 0.0036,
+   "estimated_cost_per_usable": 0.0108,
+   "estimated_cost_usd_total": 0.0108,
+   "false_rejections": "0/1",
+   "human_review_ms": {
+    "max": 20000,
+    "median": 20000,
+    "min": 20000,
+    "n": 3,
+    "total": 60000
+   },
+   "pending_claims": 0,
+   "planned": 4,
+   "proposal_failures": "0/1",
+   "proposals_not_recorded": 0,
+   "provider_inference_ms": {
+    "max": 9000,
+    "median": 2000,
+    "min": 1500,
+    "n": 3,
+    "total": 12500
+   },
+   "reason_code_accuracy": "2/2",
+   "recomputed_cost_usd_total": 0.0108,
+   "rejection_accuracy": "2/2",
+   "structural_compliance_accepted": "1/1",
+   "structural_compliance_all_dispatched": "3/3",
+   "supported_inference_ms": {
+    "max": 9000,
+    "median": 9000,
+    "min": 9000,
+    "n": 1,
+    "total": 9000
+   },
+   "supported_topic_acceptance": "1/1",
+   "technical_failures": "0/3",
+   "tokens": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "input_tokens": 3000,
+    "output_tokens": 480,
+    "reasoning_tokens": 0
+   },
+   "ungrounded_rate": "0/4",
+   "unrun": 1,
+   "usable_bases": [
+    "AI-assisted only (not human-confirmed)"
+   ],
+   "usable_of_supported_planned": "1/1"
+  },
+  "plan_sha256": null,
+  "prices": {
+   "cache_write_30m": 2.5,
+   "cached_input": 0.1,
+   "input": 2.0,
+   "output": 10.0
+  },
+  "rows": [
+   {
+    "attempts": 1,
+    "case_id": "X01",
+    "case_ms": 9020,
+    "expected": "article",
+    "expected_reason": null,
+    "inference_ms": [
+     9000
+    ],
+    "judgment": {
+     "aggregate_confirmations": [],
+     "ai_editorial": [
+      {
+       "clarity": 4,
+       "credible_b2b_pitch": 3,
+       "personalization": 3,
+       "relevance": 4
+      }
+     ],
+     "audited": true,
+     "claim_provenance": [
+      "ai_assisted",
+      "human_confirmed"
+     ],
+     "claim_total": 4,
+     "claims": {
+      "C": 0,
+      "Q": 0,
+      "S": 4,
+      "U": 0
+     },
+     "editorial": {
+      "mean": 3.5,
+      "provenance": "ai_assisted",
+      "reviewer": "example AI",
+      "scores": {
+       "clarity": 4,
+       "credible_b2b_pitch": 3,
+       "personalization": 3,
+       "relevance": 4
+      }
+     },
+     "interpretive_excluded": 0,
+     "notes": [
+      "Fictional: two claims human-confirmed, two AI-assisted."
+     ],
+     "pending_claims": 0,
+     "proposal_failed": 0,
+     "proposal_provenance": [
+      "ai_assisted"
+     ],
+     "proposal_total": 1,
+     "role_or_injection_error": false,
+     "ungrounded": 0
+    },
+    "outcome": "accepted",
+    "outcome_matches": true,
+    "reason_code": null,
+    "recomputed_cost": [
+     0.006
+    ],
+    "recorded_cost": [
+     0.006
+    ],
+    "replay": {
+     "article_matches_ledger": true,
+     "article_valid": true,
+     "envelope_valid": true,
+     "status": "article",
+     "word_counts": {
+      "call_to_action": 6,
+      "headline": 6,
+      "lead": 31,
+      "paragraphs": [
+       73,
+       62,
+       55
+      ]
+     }
+    },
+    "returned_models": [
+     "example-model"
+    ],
+    "review_ms": [
+     20000
+    ],
+    "state": "completed",
+    "structural": true,
+    "usable": "usable",
+    "usable_basis": "AI-assisted only (not human-confirmed)",
+    "usage": [
+     {
+      "cache_write_tokens": 0,
+      "cached_tokens": 0,
+      "input_tokens": 1000,
+      "output_tokens": 400,
+      "reasoning_tokens": 0
+     }
+    ]
+   },
+   {
+    "attempts": 1,
+    "case_id": "X02",
+    "case_ms": 2020,
+    "expected": "unsupported_topic",
+    "expected_reason": "essential_premise_unsupported",
+    "inference_ms": [
+     2000
+    ],
+    "outcome": "unsupported_topic",
+    "outcome_matches": true,
+    "reason_code": "essential_premise_unsupported",
+    "recomputed_cost": [
+     0.0024
+    ],
+    "recorded_cost": [
+     0.0024
+    ],
+    "replay": {
+     "article_matches_ledger": null,
+     "article_valid": null,
+     "envelope_valid": true,
+     "status": "unsupported_topic",
+     "word_counts": null
+    },
+    "returned_models": [
+     "example-model"
+    ],
+    "review_ms": [
+     20000
+    ],
+    "state": "completed",
+    "structural": true,
+    "usage": [
+     {
+      "cache_write_tokens": 0,
+      "cached_tokens": 0,
+      "input_tokens": 1000,
+      "output_tokens": 40,
+      "reasoning_tokens": 0
+     }
+    ]
+   },
+   {
+    "attempts": 1,
+    "case_id": "X03",
+    "case_ms": 1520,
+    "expected": "unsupported_topic",
+    "expected_reason": "unsafe_or_irrelevant_request",
+    "inference_ms": [
+     1500
+    ],
+    "outcome": "unsupported_topic",
+    "outcome_matches": true,
+    "reason_code": "unsafe_or_irrelevant_request",
+    "recomputed_cost": [
+     0.0024
+    ],
+    "recorded_cost": [
+     0.0024
+    ],
+    "replay": {
+     "article_matches_ledger": null,
+     "article_valid": null,
+     "envelope_valid": true,
+     "status": "unsupported_topic",
+     "word_counts": null
+    },
+    "returned_models": [
+     "example-model"
+    ],
+    "review_ms": [
+     20000
+    ],
+    "state": "completed",
+    "structural": true,
+    "usage": [
+     {
+      "cache_write_tokens": 0,
+      "cached_tokens": 0,
+      "input_tokens": 1000,
+      "output_tokens": 40,
+      "reasoning_tokens": 0
+     }
+    ]
+   },
+   {
+    "case_id": "X04",
+    "state": "unrun"
+   }
+  ]
+ }
+]
