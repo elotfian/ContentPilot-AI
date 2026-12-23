@@ -177,6 +177,8 @@ docker compose down
 
 ## Proposed Cloud Architecture
 
+![Proposed Google Cloud Architecture](docs/cloud-architecture.svg)
+
 A future Google Cloud deployment could use:
 
 - Separate Cloud Run services for the frontend and backend

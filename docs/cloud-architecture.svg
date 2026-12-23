@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<title>Proposed Google Cloud architecture for the newsletter POC</title>
+<desc>The editor signs in through IAP to Streamlit on Cloud Run. Streamlit calls FastAPI via authenticated HTTPS and two business endpoints. FastAPI reads and writes context records in Firestore, uses Secret Manager for the provider key, invokes the external OpenAI API and validates the returned article. Streamlit previews and exports the same validated content. Artifact Registry, Cloud Logging and Monitoring support both services. Cloud deployment is proposed, not tested.</desc>
+<defs>
+<marker id="blue" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#2D73A9"/></marker>
+<marker id="green" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#187867"/></marker>
+<marker id="amber" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#A3652D"/></marker>
+</defs><g font-family="DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="1920" height="1080" rx="0" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<text x="60" y="79" font-size="52" font-weight="700" text-anchor="start" fill="#152D43">From Local POC to Google Cloud</text>
+<text x="63" y="127" font-size="28" font-weight="400" text-anchor="start" fill="#4F6274">Proposed target architecture for B2B newsletter generation</text>
+<path d="M60 157 L1860 157" stroke="#D1DCE5" stroke-width="2" fill="none"/>
+<rect x="330" y="189" width="1180" height="800" rx="26" fill="#F5F8FB" stroke="#91ACC1" stroke-width="3"/>
+<text x="372" y="249" font-size="34" font-weight="700" text-anchor="start" fill="#245F93">Google Cloud</text>
+<text x="374" y="288" font-size="24" font-weight="400" text-anchor="start" fill="#4F6274">europe-west1 (proposed)</text>
+<rect x="45" y="408" width="235" height="306" rx="18" fill="#FFFFFF" stroke="#ABBCCA" stroke-width="3"/>
+<text x="162.5" y="464" font-size="36" font-weight="700" text-anchor="middle" fill="#152D43">Editor</text>
+<text x="162.5" y="518" font-size="26" font-weight="400" text-anchor="middle" fill="#4F6274">Two PDFs</text>
+<text x="162.5" y="556" font-size="25" font-weight="400" text-anchor="middle" fill="#4F6274">Marketing topic</text>
+<path d="M73 582 L252 582" stroke="#D1DCE5" stroke-width="2" fill="none"/>
+<text x="162.5" y="625" font-size="23" font-weight="700" text-anchor="middle" fill="#166F60">Article preview</text>
+<text x="162.5" y="663" font-size="23" font-weight="700" text-anchor="middle" fill="#166F60">PDF download</text>
+<rect x="378" y="408" width="400" height="306" rx="18" fill="#EAF3FC" stroke="#78A3C8" stroke-width="3"/>
+<rect x="394" y="425" width="368" height="48" rx="10" fill="#D6E8F8" stroke="#D6E8F8" stroke-width="0"/>
+<text x="578" y="457" font-size="24" font-weight="700" text-anchor="middle" fill="#245F93">IAP · Editor sign-in</text>
+<text x="409" y="512" font-size="24" font-weight="700" text-anchor="start" fill="#245F93">Cloud Run · UI</text>
+<text x="409" y="562" font-size="42" font-weight="700" text-anchor="start" fill="#152D43">Streamlit</text>
+<text x="409" y="610" font-size="26" font-weight="400" text-anchor="start" fill="#4F6274">Upload &amp; preview</text>
+<text x="409" y="649" font-size="25" font-weight="400" text-anchor="start" fill="#4F6274">Reuse context ID</text>
+<text x="409" y="688" font-size="26" font-weight="700" text-anchor="start" fill="#166F60">Export PDF (ReportLab)</text>
+<rect x="969" y="408" width="470" height="306" rx="18" fill="#EAF3FC" stroke="#78A3C8" stroke-width="3"/>
+<rect x="985" y="425" width="438" height="48" rx="10" fill="#D6E8F8" stroke="#D6E8F8" stroke-width="0"/>
+<text x="1204" y="457" font-size="24" font-weight="700" text-anchor="middle" fill="#245F93">IAM · UI identity only</text>
+<text x="1000" y="512" font-size="24" font-weight="700" text-anchor="start" fill="#245F93">Cloud Run · Backend</text>
+<text x="1000" y="562" font-size="42" font-weight="700" text-anchor="start" fill="#152D43">FastAPI</text>
+<text x="1000" y="610" font-size="25" font-weight="400" text-anchor="start" fill="#4F6274">Extract PDF evidence</text>
+<text x="1000" y="649" font-size="25" font-weight="400" text-anchor="start" fill="#4F6274">E2-v5-Sol generation</text>
+<text x="1000" y="688" font-size="25" font-weight="700" text-anchor="start" fill="#166F60">Validate JSON &amp; structure</text>
+<rect x="1570" y="408" width="300" height="306" rx="18" fill="#FFF5E8" stroke="#D1A06E" stroke-width="3"/>
+<text x="1720" y="478" font-size="23" font-weight="700" text-anchor="middle" fill="#935923">EXTERNAL LLM</text>
+<text x="1720" y="540" font-size="35" font-weight="700" text-anchor="middle" fill="#152D43">OpenAI API</text>
+<text x="1720" y="592" font-size="29" font-weight="400" text-anchor="middle" fill="#4F6274">GPT-6.2 Sol</text>
+<text x="1720" y="633" font-size="24" font-weight="400" text-anchor="middle" fill="#4F6274">Low reasoning</text>
+<path d="M288 564 L370 564" stroke="#2D73A9" stroke-width="4" fill="none" marker-end="url(#blue)" marker-start="url(#blue)"/>
+<rect x="287" y="527" width="84" height="29" rx="6" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<text x="329" y="549" font-size="19" font-weight="700" text-anchor="middle" fill="#245F93">HTTPS</text>
+<path d="M786 564 L961 564" stroke="#2D73A9" stroke-width="4" fill="none" marker-end="url(#blue)" marker-start="url(#blue)"/>
+<text x="874" y="516" font-size="23" font-weight="700" text-anchor="middle" fill="#245F93">HTTPS +</text>
+<text x="874" y="542" font-size="23" font-weight="700" text-anchor="middle" fill="#245F93">ID token</text>
+<text x="874" y="604" font-size="19" font-weight="700" text-anchor="middle" fill="#245F93">POST /contexts</text>
+<text x="874" y="634" font-size="19" font-weight="700" text-anchor="middle" fill="#245F93">POST /articles</text>
+<path d="M1447 564 L1562 564" stroke="#A3652D" stroke-width="4" fill="none" marker-end="url(#amber)" marker-start="url(#amber)"/>
+<rect x="1450" y="503" width="109" height="51" rx="7" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<text x="1504.5" y="526" font-size="19" font-weight="700" text-anchor="middle" fill="#935923">Evidence</text>
+<text x="1504.5" y="549" font-size="19" font-weight="700" text-anchor="middle" fill="#935923">+ topic</text>
+<rect x="1455" y="581" width="101" height="52" rx="7" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<text x="1505.5" y="603" font-size="18" font-weight="400" text-anchor="middle" fill="#935923">Candidate</text>
+<text x="1505.5" y="626" font-size="19" font-weight="400" text-anchor="middle" fill="#935923">JSON</text>
+<rect x="969" y="226" width="470" height="123" rx="18" fill="#EAF6F0" stroke="#7AB2A2" stroke-width="3"/>
+<text x="1000" y="268" font-size="32" font-weight="700" text-anchor="start" fill="#166F60">Firestore</text>
+<text x="1000" y="302" font-size="25" font-weight="400" text-anchor="start" fill="#4F6274">Context ID · Evidence · Expiry</text>
+<text x="1000" y="329" font-size="22" font-weight="400" text-anchor="start" fill="#166F60">Replaces local SQLite</text>
+<path d="M1204 357 L1204 400" stroke="#187867" stroke-width="4" fill="none" marker-end="url(#green)" marker-start="url(#green)"/>
+<text x="1222" y="386" font-size="22" font-weight="700" text-anchor="start" fill="#166F60">Read / write · IAM</text>
+<rect x="969" y="771" width="470" height="81" rx="18" fill="#FFF8EA" stroke="#D9BD7F" stroke-width="3"/>
+<text x="995" y="805" font-size="28" font-weight="700" text-anchor="start" fill="#935923">Secret Manager</text>
+<text x="995" y="835" font-size="22" font-weight="400" text-anchor="start" fill="#4F6274">API key · Backend only</text>
+<path d="M1204 763 L1204 722" stroke="#A3652D" stroke-width="4" fill="none" marker-end="url(#amber)"/>
+<text x="1222" y="750" font-size="22" font-weight="700" text-anchor="start" fill="#935923">IAM</text>
+<text x="378" y="804" font-size="26" font-weight="700" text-anchor="start" fill="#152D43">Data minimization</text>
+<text x="378" y="836" font-size="24" font-weight="400" text-anchor="start" fill="#4F6274">No persistent PDFs or articles</text>
+<path d="M378 880 L1439 880" stroke="#D1DCE5" stroke-width="2" fill="none"/>
+<text x="378" y="933" font-size="25" font-weight="700" text-anchor="start" fill="#4F6274">Operations</text>
+<text x="579" y="933" font-size="26" font-weight="700" text-anchor="start" fill="#245F93">Artifact Registry</text>
+<text x="839" y="933" font-size="26" font-weight="700" text-anchor="start" fill="#4F6274">·</text>
+<text x="877" y="933" font-size="26" font-weight="700" text-anchor="start" fill="#245F93">Logging &amp; Monitoring</text>
+<path d="M60 1010 L1860 1010" stroke="#D1DCE5" stroke-width="2" fill="none"/>
+<text x="60" y="1046" font-size="24" font-weight="400" text-anchor="start" fill="#4F6274">Design only · Not deployed or cloud-tested · PDF from validated JSON, no extra inference</text>
+</g></svg>
